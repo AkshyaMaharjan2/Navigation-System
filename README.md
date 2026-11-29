@@ -18,3 +18,26 @@ src/FileLoader.cpp \
 
 
 --> ./campus
+
+View all facilities
+Search facility by ID
+Search facility by name
+Search facility by category
+
+View campus graph
+Display graph counts and degrees
+
+Find reachable buildings (BFS)
+Find shortest path (BFS)
+
+Add department
+Search department
+Display department hierarchy*
+Preorder traversal**
+Postorder traversal
+Level-order traversal
+Department statistics
+
+Facility category report
+Graph connectivity report
+Exit

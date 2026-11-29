@@ -1,26 +1,42 @@
+
 # Group Contributions Report
 
 **Project:** Smart Campus Navigation and Facility Analytics System
 
-**Member A - Christion**
-- Worked on the Facility Management part of the project.
-- Worked the custom hash table for storing and finding facilities.
-- Worked on searching and managing facility information.
+## Member Contributions
 
-**Member B – Om**
-- Worked on the Campus Graph part of the project.
-- Worked on storing campus locations and connections.
-- Worked on the navigation features using the graph.
+### Member A – Christion
+- Developed the Facility Management component.
+- Implemented the custom hash table for storing and finding facilities.
+- Worked on facility validation, searching, and category reporting.
 
-**Member C – Akshya**
-- Worked on the Department Tree part of the project.
-- Worked on loading and checking department information from the file.
-- Worked on adding and searching departments.
-- Worked on displaying the department hierarchy.
-- Worked on preorder, postorder, and level-order traversals.
+**Individual Reflection:**
+
+I developed the Facility Management component and worked on the custom hash table. I also reviewed the facility searching and validation features to make sure facility records were handled correctly. During testing, I found and fixed [describe the specific bug you fixed]. This helped improve the reliability of the facility management system.
+
+### Member B – Om
+- Developed the Campus Graph component.
+- Implemented campus building and connection management.
+- Worked on BFS traversal, shortest-path navigation, and connectivity reporting.
+
+**Individual Reflection:**
+
+I developed the Campus Graph component, which stores campus buildings and their connections. I implemented navigation features such as BFS traversal, shortest-path searching, and connectivity reporting. I also reviewed the graph implementation and tested how buildings and connections were loaded. One issue I found was signed and unsigned integer comparisons in loops, which I fixed by using `size_t` instead of `int`.
+
+### Member C – Akshya
+- Developed the Department Tree component.
+- Worked on loading and validating department information.
+- Implemented department insertion and searching.
+- Developed department hierarchy display and preorder, postorder, and level-order traversals.
 - Worked on calculating department statistics.
 
-**Team Contributions**
-- Each member worked on their assigned part of the project.
-- We worked together to connect our parts into one program.
-- We also helped with testing, fixing errors, and preparing the project files.
+**Individual Reflection:**
+
+I developed the Department Tree component and implemented department insertion, searching, and traversal operations. I also worked on loading department information and displaying the department hierarchy. I reviewed the department tree functionality and tested its statistics and traversal features. During testing, I found and fixed [describe the specific bug you fixed].
+
+## Team Contributions
+
+- Each member developed and tested their assigned component.
+- We worked together to integrate all three components into one program.
+- We reviewed each other's code and helped identify and fix errors.
+- We tested the complete system and prepared the project files and documentation.

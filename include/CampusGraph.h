@@ -49,6 +49,9 @@ public:
 
     // Display isolated buildings and connected components
     void connectivityReport();
+    
+    // Display Graph Counts and Degree
+    void displayGraphCountsAndDegree() const;
 
 };
 

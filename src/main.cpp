@@ -50,36 +50,32 @@ int main()
 
         
 
-        cout << "1. Display All Facilities\n";
+        cout << "1. View All Facilities\n";
         cout << "2. Search Facility by ID\n";
         cout << "3. Search Facility by Name\n";
         cout << "4. Search Facility by Category\n";
-        cout << "5. Display Facility Category Report\n";
 
-      
          cout << "\n===== CAMPUS NAVIGATION =====\n";
 
-        cout << "6. Display Buildings\n";
-        cout << "7. BFS Traversal\n";
-        cout << "8. Find Shortest Path\n";
-        cout << "9. Connectivity Report\n";
+        cout << "5. View Campus Graph\n";
+        cout << "6. Display graph counts and degree\n";
+        cout << "7. Find Reachable Buildings (BFS) \n";
+        cout << "8. Find Shortest Path (BFS) \n";
+        
 
         cout << "\n--- Department Tree Management ---" << endl;
-        cout << "10. Add Department" << endl;
-        cout << "11. Search Department" << endl;
-        cout << "12. Display Department Hierarchy" << endl;
-        cout << "13. Preorder Traversal" << endl;
-        cout << "14. Postorder Traversal" << endl;
-        cout << "15. Level Order Traversal" << endl;
-        cout << "16. Department Statistics" << endl;
+        cout << "9. Add Department" << endl;
+        cout << "10. Search Department" << endl;
+        cout << "11. Display Department Hierarchy" << endl;
+        cout << "12. Preorder Traversal" << endl;
+        cout << "13. Postorder Traversal" << endl;
+        cout << "14. Level Order Traversal" << endl;
+        cout << "15. Department Statistics" << endl;
 
-        cout << "\n--- Facility Management ---" << endl;
-        cout << "17. View All Facilities" << endl;
-        cout << "18. Search Facility by ID" << endl;
-        cout << "19. Search Facility by Name" << endl;
-        cout << "20. Search Facility by Category" << endl;
-        cout << "21. Facility Category Report" << endl;
-        cout << "0. Exit" << endl;
+      
+        cout << "16. Facility Category Report" << endl;
+        cout << "17.  Graph Connectivity Report\n";
+        cout << "18. Exit" << endl;
 
         cout << "\nEnter your choice: ";
 
@@ -124,22 +120,25 @@ int main()
 
             case 4: {
                 string category;
+
                 cin.ignore(10000, '\n');
 
                 cout << "Enter Facility Category: ";
                 getline(cin, category);
 
                 facilityManager.searchByCategory(category);
+
                 break;
             }
 
             case 5:
-                facilityManager.displayCategoryReport();
+                campus.displayBuildings();
                 break;
 
             case 6:
-                campus.displayBuildings();
-                break;
+                campus.displayGraphCountsAndDegree();
+                break; 
+
 
             case 7:
                 cout << "Enter starting building Name: ";
@@ -158,11 +157,10 @@ int main()
                 campus.shortestPath(startName, endName);
                 break;
 
-            case 9:
-                campus.connectivityReport();
-                break;
+                
+         
             // Add Department
-            case 10:
+            case 9:
             {
                 string departmentName;
                 string parentName;
@@ -188,7 +186,7 @@ int main()
             }
 
             // Search Department
-            case 11:
+            case 10:
             {
                 string departmentName;
 
@@ -201,75 +199,46 @@ int main()
             }
 
             // Display Hierarchy
-            case 12:
+            case 11:
                 departmentTree.displayHierarchy();
                 break;
 
             // Preorder Traversal
-            case 13:
+            case 12:
                 departmentTree.preorderTraversal();
                 break;
 
             // Postorder Traversal
-            case 14:
+            case 13:
                 departmentTree.postorderTraversal();
                 break;
 
             // Level Order Traversal
-            case 15:
+            case 14:
                 departmentTree.levelOrderTraversal();
                 break;
 
             // Department Statistics
-            case 16:
+            case 15:
                 departmentTree.displayStatistics();
                 break;
 
-            case 17:
-                facilityManager.displayAllFacilities();
-                break;
+            
+            case 16:
 
-            case 18:
-            {
-                string facilityID;
-                cout << "Enter facility ID: ";
-                getline(cin >> ws, facilityID);
-                facilityManager.searchByID(facilityID);
-                break;
-            }
-
-            case 19:
-            {
-                string facilityName;
-                cout << "Enter facility name: ";
-                getline(cin >> ws, facilityName);
-                facilityManager.searchByName(facilityName);
-                break;
-            }
-
-            case 20:
-            {
-                string category;
-                cout << "Enter facility category: ";
-                getline(cin >> ws, category);
-                facilityManager.searchByCategory(category);
-                break;
-            }
-
-            case 21:
                 facilityManager.displayCategoryReport();
                 break;
 
-            // Exit
-            case 0:
-                cout << "Thank you for using the program!" << endl;
+               case 17:
+                campus.connectivityReport();
                 break;
+
 
             default:
                 cout << "Invalid choice. Please try again." << endl;
         }
 
-    } while (choice != 0);
+    } while (choice != 18);
 
     return 0;
 }

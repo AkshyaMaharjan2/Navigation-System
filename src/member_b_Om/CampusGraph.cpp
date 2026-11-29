@@ -236,6 +236,7 @@ void CampusGraph::shortestPath(string startName, string endName) {
         return;
     }
 
+
     vector<bool> visited(buildings.size(), false);
 
     // Stores the previous building in the route
@@ -291,18 +292,44 @@ void CampusGraph::shortestPath(string startName, string endName) {
 
     cout << "\nShortest Path:\n";
 
-    for (int index : path) {
-
-        cout << buildings[index].name;
-
-        if (index != destination) {
-            cout << " -> ";
-        }
+    for (int buildingIndex : path){
+        cout << buildings[buildingIndex].name << endl;
     }
 
+    //  Display number of connections 
     cout << "\nTotal connections: " << path.size() - 1 << endl;
 }
 
+void CampusGraph::displayGraphCountsAndDegree() const {
+
+    cout << "\n========== GRAPH INFORMATION ==========\n";
+
+    // Count vertices (buildings)
+    size_t vertexCount = buildings.size();
+
+    // Calculate total degrees
+    size_t totalDegree = 0;
+
+    cout << "Total Buildings (Vertices): " << vertexCount << endl;
+
+    cout << "\nDegree of Each Building:\n";
+
+    for (const Building& building : buildings) {
+
+        size_t degree = building.neighbors.size();
+
+        cout << building.name << " : " << degree << endl;
+
+        totalDegree += degree;
+    }
+
+    // Each undirected edge is counted twice in total degree
+    size_t edgeCount = totalDegree / 2;
+
+    cout << "\nTotal Connections (Edges): " << edgeCount << endl;
+
+    cout << "Total Degree: " << totalDegree << endl;
+}
 
 
 
