@@ -1,0 +1,167 @@
+SMART CAMPUS NAVIGATION AND FACILITY ANALYTICS SYSTEM
+TEST RESULTS
+The following test cases are used to evaluate the functionality of the Smart Campus Navigation and Facility Analytics System. Each test is performed using the program's menu and input files. The actual results and status are recorded after testing.
+Test ID: FAC-1 Test Name: Load Facilities
+Input/Action: Start the program and load facilities from facilities.txt.
+Expected Result: The program loads valid facility records, validates facility IDs and building references, and rejects invalid records.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: FAC-2 Test Name: Display All Facilities
+Input/Action: Select View All Facilities from the menu.
+Expected Result: The program displays all accepted facility records and the total number of facilities. If no facilities exist, an appropriate message is displayed.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: FAC-3 Test Name: Search Facility by ID
+Input/Action: Select Search Facility by ID and enter a valid facility ID.
+Expected Result: The program displays the facility associated with the entered ID. Invalid-format IDs and IDs that do not exist are handled appropriately.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: FAC-4 Test Name: Search Facility by Name
+Input/Action: Select Search Facility by Name and enter a facility name.
+Expected Result: The program displays all facilities that match the exact name. The search ignores capitalization and outer whitespace.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: FAC-5 Test Name: Search Facility by Category
+Input/Action: Select Search Facility by Category and enter a facility category.
+Expected Result: The program displays all facilities matching the exact category and the total number of matches. The search ignores capitalization and outer whitespace.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: FAC-6 Test Name: Duplicate Facility ID Validation
+Input/Action: Load a facilities file containing duplicate facility IDs.
+Expected Result: Duplicate facility IDs are rejected, and the first accepted record is retained.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+Test ID: GRAPH-1 Test Name: Load Buildings and Connections
+Input/Action: Start the program and load buildings.txt and connections.txt.
+Expected Result: The program loads valid buildings and connections and handles invalid records appropriately.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: GRAPH-2 Test Name: Display Campus Graph
+Input/Action: Select View Campus Graph from the menu.
+Expected Result: The program displays the campus buildings and their connections.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: GRAPH-3 Test Name: Display Graph Counts and Degree
+Input/Action: Select Display graph counts and degree from the menu.
+Expected Result: The program displays graph information, including the number of buildings, connections, and building degree information as required.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: BFS-1 Test Name: BFS Reachability and Visit Order
+Input/Action: Select Find Reachable Buildings (BFS) and enter a valid starting building.
+Expected Result: The program uses BFS to display reachable buildings in visit order, including their distances from the starting building.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: BFS-2 Test Name: BFS Reachable Building Count
+Input/Action: Run BFS from a valid starting building.
+Expected Result: The program displays the number of reachable buildings out of the total buildings in the graph. The starting building has a distance of zero.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: BFS-3 Test Name: BFS Invalid or Isolated Starting Building
+Input/Action: Run BFS using an unknown building name and an isolated building name.
+Expected Result: An unknown building produces an error message. An isolated building displays itself as the only reachable building with distance zero.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: BFS-4 Test Name: Find Shortest Path
+Input/Action: Select Find Shortest Path and enter a valid starting building and destination building.
+Expected Result: The program uses BFS to find the shortest route between the buildings based on the number of connections.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: BFS-5 Test Name: Shortest Path Display and Edge Cases
+Input/Action: Test a valid route, the same starting and destination building, and a pair of buildings with no route between them.
+Expected Result: The program displays each building in the path on a separate line and the total number of connections. The same building produces zero connections. If no route exists, the program displays an appropriate message.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: GRAPH-4 Test Name: Graph Connectivity Report
+Input/Action: Select Graph Connectivity Report from the menu.
+Expected Result: The program displays graph connectivity information, including connected components, isolated buildings, and required graph statistics.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+Test ID: TREE-1 Test Name: Load Departments
+Input/Action: Start the program and load departments.txt.
+Expected Result: The program loads the department information and builds the department hierarchy.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: TREE-2 Test Name: Add Department
+Input/Action: Select Add Department and enter a new department name and parent department when required.
+Expected Result: The program successfully adds a department to the department tree when the input and parent are valid.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: TREE-3 Test Name: Search Department
+Input/Action: Select Search Department and enter an existing and a non-existing department name.
+Expected Result: The program displays the department information when found and an appropriate message when not found.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: TREE-4 Test Name: Display Department Hierarchy
+Input/Action: Select Display Department Hierarchy from the menu.
+Expected Result: The program displays the department hierarchy in its parent-child structure.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: TREE-5 Test Name: Preorder Traversal
+Input/Action: Select Preorder Traversal from the menu.
+Expected Result: The program displays the departments using preorder traversal.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: TREE-6 Test Name: Postorder Traversal
+Input/Action: Select Postorder Traversal from the menu.
+Expected Result: The program displays the departments using postorder traversal.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: TREE-7 Test Name: Level-Order Traversal
+Input/Action: Select Level Order Traversal from the menu.
+Expected Result: The program displays the departments using level-order traversal.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: TREE-8 Test Name: Department Statistics
+Input/Action: Select Department Statistics from the menu.
+Expected Result: The program displays the required department tree statistics.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+Test ID: UI-1 Test Name: Repeating Menu
+Input/Action: Perform multiple menu operations without exiting.
+Expected Result: The program returns to the main menu after each operation.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: UI-2 Test Name: Menu Options
+Input/Action: Check all menu options and select each required operation.
+Expected Result: All required operations are accessible through the menu.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: UI-3 Test Name: Invalid Menu Input
+Input/Action: Enter letters, invalid numbers, and out-of-range menu choices.
+Expected Result: The program displays an error message and handles invalid input without crashing.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: UI-4 Test Name: Name Input Validation
+Input/Action: Enter names containing spaces and test blank name inputs where required.
+Expected Result: The program accepts names containing spaces and handles blank names appropriately.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]
+
+Test ID: UI-5 Test Name: Exit Program
+Input/Action: Select the exit option from the menu.
+Expected Result: The program exits cleanly.
+Actual Result: [Record the result after testing.]
+Status: [PASS/FAIL]

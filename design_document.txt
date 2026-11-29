@@ -1,0 +1,56 @@
+SMART CAMPUS NAVIGATION AND FACILITY ANALYTICS SYSTEM
+DESIGN DOCUMENT
+	1	Project Overview
+The Smart Campus Navigation and Facility Analytics System is a C++ program designed to help users navigate campus buildings and explore facility and department information. The system allows users to search for facilities, view campus building connections, find the shortest path between buildings, manage department information, and generate reports.
+The project uses different data structures and algorithms to organize and process information efficiently. It includes a graph for campus navigation, a hash table for facility ID searches, and a tree for department management.
+	2	System Architecture
+The system is divided into several components, each responsible for a different function.
+	•	main.cpp: Controls the program, loads the data files, and displays the main menu. It connects the different components and allows users to select operations.
+	•	Facility: Manages facility records, displays facilities, searches facilities by ID, name, or category, and generates category reports.
+	•	HashTable: Stores and searches facility information using facility IDs.
+	•	CampusGraph: Manages campus buildings and connections. It supports displaying the graph, graph statistics, BFS reachability, shortest-path searches, and connectivity reports.
+	•	DepartmentTree: Manages department information using a tree structure. It supports adding, searching, displaying, traversing, and calculating department statistics.
+	3	Data Structures
+The project uses the following data structures:
+	•	Vector: Used to store building and facility information.
+	•	Hash Table: Used to organize and search facility information by ID.
+	•	Graph: Used to represent campus buildings and connections between buildings.
+	•	Queue: Used by Breadth-First Search to explore buildings.
+	•	Tree: Used to organize departments and their parent-child relationships.
+These data structures help organize information and support the different operations of the system.
+	4	File Handling
+The program reads information from text files located in the data folder.
+	•	buildings.txt: Contains the campus building information.
+	•	connections.txt: Contains connections between campus buildings.
+	•	facilities.txt: Contains facility information, including facility ID, facility name, building, and category.
+	•	departments.txt: Contains department information used to build the department hierarchy.
+The program loads the files when it starts. It also checks records and handles invalid information during loading. Facilities are loaded after the campus buildings so facility records can be checked against the accepted building list.
+	5	Algorithms
+The system uses the following algorithms:
+	•	Facility ID Search: Uses a custom hash table to locate a facility using its ID.
+	•	Facility Name Search: Searches for facilities using exact name matching while ignoring capitalization and outer whitespace.
+	•	Facility Category Search: Searches for facilities by category using exact matching while ignoring capitalization and outer whitespace.
+	•	Breadth-First Search (BFS): Uses a queue and visited structure to explore reachable buildings from a starting building.
+	•	Shortest Path: Uses BFS to find a route with the fewest connections between a starting building and a destination building.
+	•	Preorder Traversal: Visits the department tree starting with the parent before its children.
+	•	Postorder Traversal: Visits the children before the parent.
+	•	Level-Order Traversal: Visits departments level by level.
+	•	Facility Category Report: Displays facility information grouped by category.
+	•	Graph Connectivity Report: Provides graph information such as connected components, isolated buildings, and building connections.
+	6	Menu and User Interface
+The program provides a menu that allows users to select different operations. The menu includes facility management, campus navigation, department tree management, and reports.
+Facility operations include viewing facilities, searching by facility ID, name, and category, and viewing a category report.
+Campus navigation operations include viewing the campus graph, displaying graph counts and degrees, finding reachable buildings using BFS, finding shortest paths, and viewing graph connectivity information.
+Department operations include adding departments, searching departments, displaying the department hierarchy, performing preorder, postorder, and level-order traversals, and displaying department statistics.
+The menu continues to display after an operation until the user chooses to exit.
+	7	Error Handling
+The program handles several types of errors to improve its reliability.
+	•	Invalid user menu inputs are handled with error messages.
+	•	Invalid or missing facility IDs are handled during facility searches.
+	•	Duplicate facility IDs are rejected.
+	•	Invalid facility records are rejected during file loading.
+	•	Facilities referencing unknown buildings are rejected.
+	•	Unknown buildings are handled during campus graph operations.
+	•	Missing or unavailable data files are reported.
+	•	Invalid department searches and operations are handled by the department tree component.
+The system provides error messages when invalid information or inputs are encountered to help users understand the problem.
